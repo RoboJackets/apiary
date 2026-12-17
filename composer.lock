@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ac4bbdeacb523dee5b218e677e24d0c2",
+    "content-hash": "5243bf433f9d2b1b4f1f3f76778a0cc8",
     "packages": [
         {
             "name": "adhocore/jwt",
@@ -3695,17 +3695,17 @@
         },
         {
             "name": "laravel/nova",
-            "version": "5.12.2",
+            "version": "5.12.3",
             "source": {
                 "type": "git",
                 "url": "git@github.com:laravel/nova.git",
-                "reference": "268d455011d0e85a72d56f509bbca7016378a3fb"
+                "reference": "5a1a52f24b6f090b493cd60f670d610eb3ea811c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://nova.laravel.com/dist/laravel/nova/laravel-nova-268d455011d0e85a72d56f509bbca7016378a3fb-zip-31d7f5.zip",
-                "reference": "268d455011d0e85a72d56f509bbca7016378a3fb",
-                "shasum": "27de1dd914d4aa21880100ad6af96165336fccd7"
+                "url": "https://nova.laravel.com/dist/laravel/nova/laravel-nova-5a1a52f24b6f090b493cd60f670d610eb3ea811c-zip-ca8113.zip",
+                "reference": "5a1a52f24b6f090b493cd60f670d610eb3ea811c",
+                "shasum": "f6cc01c41beb0e753cbfd95f2ddeabf5b8e7758c"
             },
             "require": {
                 "brick/money": "^0.8|^0.9|^0.10|^0.11|^0.12|^0.13|^0.14|^0.15",
@@ -3873,10 +3873,10 @@
                 "laravel"
             ],
             "support": {
-                "source": "https://github.com/laravel/nova/tree/v5.12.2",
+                "source": "https://github.com/laravel/nova/tree/v5.12.3",
                 "issues": "https://github.com/laravel/nova/issues"
             },
-            "time": "2026-12-10T07:43:01+00:00"
+            "time": "2026-12-16T15:02:52+00:00"
         },
         {
             "name": "laravel/passkeys",
@@ -10121,22 +10121,30 @@
         },
         {
             "name": "symfony/html-sanitizer",
-            "version": "v8.1.12",
+            "version": "v8.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/html-sanitizer.git",
-                "reference": "dabda9c20d51beaaeadb08f1bd50c124fa08bfb9"
+                "reference": "722b1c3e63315e10e33e7a893936642a0bf88f87"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/html-sanitizer/zipball/dabda9c20d51beaaeadb08f1bd50c124fa08bfb9",
-                "reference": "dabda9c20d51beaaeadb08f1bd50c124fa08bfb9",
+                "url": "https://api.github.com/repos/symfony/html-sanitizer/zipball/722b1c3e63315e10e33e7a893936642a0bf88f87",
+                "reference": "722b1c3e63315e10e33e7a893936642a0bf88f87",
                 "shasum": ""
             },
             "require": {
                 "ext-dom": "*",
                 "league/uri": "^6.5|^7.0",
                 "php": ">=8.4.1"
+            },
+            "conflict": {
+                "symfony/config": "<8.2",
+                "symfony/dependency-injection": "<8.2"
+            },
+            "require-dev": {
+                "symfony/config": "^8.2",
+                "symfony/dependency-injection": "^8.2"
             },
             "type": "library",
             "autoload": {
@@ -10169,7 +10177,7 @@
                 "sanitizer"
             ],
             "support": {
-                "source": "https://github.com/symfony/html-sanitizer/tree/v8.1.12"
+                "source": "https://github.com/symfony/html-sanitizer/tree/v8.2.2"
             },
             "funding": [
                 {
@@ -10189,8 +10197,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T18:01:43+00:00",
-            "published-time": "2026-11-25T09:28:30+00:00"
+            "time": "2026-12-15T18:50:07+00:00",
+            "published-time": "2026-12-16T08:40:06+00:00"
         },
         {
             "name": "symfony/http-client",
@@ -10379,22 +10387,23 @@
         },
         {
             "name": "symfony/http-foundation",
-            "version": "v7.4.24",
+            "version": "v7.4.27",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-foundation.git",
-                "reference": "3b6540d9640f5f717c0bac5192748925e81f4533"
+                "reference": "fd087d43a4f723090e3675bb20bed43bd0e9c702"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/3b6540d9640f5f717c0bac5192748925e81f4533",
-                "reference": "3b6540d9640f5f717c0bac5192748925e81f4533",
+                "url": "https://api.github.com/repos/symfony/http-foundation/zipball/fd087d43a4f723090e3675bb20bed43bd0e9c702",
+                "reference": "fd087d43a4f723090e3675bb20bed43bd0e9c702",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.2",
                 "symfony/deprecation-contracts": "^2.5|^3",
-                "symfony/polyfill-mbstring": "^1.1"
+                "symfony/polyfill-mbstring": "^1.1",
+                "symfony/polyfill-php83": "^1.30"
             },
             "conflict": {
                 "doctrine/dbal": "<3.6",
@@ -10437,7 +10446,7 @@
             "description": "Defines an object-oriented layer for the HTTP specification",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/http-foundation/tree/v7.4.24"
+                "source": "https://github.com/symfony/http-foundation/tree/v7.4.27"
             },
             "funding": [
                 {
@@ -10457,8 +10466,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T18:01:43+00:00",
-            "published-time": "2026-11-25T09:24:49+00:00"
+            "time": "2026-12-16T07:05:10+00:00",
+            "published-time": "2026-12-16T08:29:37+00:00"
         },
         {
             "name": "symfony/http-kernel",
@@ -11572,16 +11581,16 @@
         },
         {
             "name": "symfony/serializer",
-            "version": "v8.1.12",
+            "version": "v8.1.15",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/serializer.git",
-                "reference": "0d8d656317c5213a0858ad7868fe19e0072f094f"
+                "reference": "d3c6a59688ad81cf4d5e3837b7111adb3e9563e4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/serializer/zipball/0d8d656317c5213a0858ad7868fe19e0072f094f",
-                "reference": "0d8d656317c5213a0858ad7868fe19e0072f094f",
+                "url": "https://api.github.com/repos/symfony/serializer/zipball/d3c6a59688ad81cf4d5e3837b7111adb3e9563e4",
+                "reference": "d3c6a59688ad81cf4d5e3837b7111adb3e9563e4",
                 "shasum": ""
             },
             "require": {
@@ -11647,7 +11656,7 @@
             "description": "Handles serializing and deserializing data structures, including object graphs, into array structures or other formats like XML and JSON.",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/serializer/tree/v8.1.12"
+                "source": "https://github.com/symfony/serializer/tree/v8.1.15"
             },
             "funding": [
                 {
@@ -11667,8 +11676,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T18:01:43+00:00",
-            "published-time": "2026-11-25T09:30:34+00:00"
+            "time": "2026-12-15T18:49:40+00:00",
+            "published-time": "2026-12-16T08:34:28+00:00"
         },
         {
             "name": "symfony/service-contracts",
