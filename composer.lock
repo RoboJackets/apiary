@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b065a0a0c4ed3dab6afb4f020d9426a6",
+    "content-hash": "a5d3925c8c02f662e40f66d6318a0d75",
     "packages": [
         {
             "name": "adhocore/jwt",
@@ -528,7 +528,7 @@
         },
         {
             "name": "backstage/laravel-minify-html-middleware",
-            "version": "v5.10.0",
+            "version": "v5.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/backstagephp/laravel-minify-html-middleware.git",
@@ -596,7 +596,7 @@
             ],
             "support": {
                 "issues": "https://github.com/backstagephp/laravel-minify-html-middleware/issues",
-                "source": "https://github.com/backstagephp/laravel-minify-html-middleware/tree/v5.10.0"
+                "source": "https://github.com/backstagephp/laravel-minify-html-middleware/tree/v5.32.1"
             },
             "funding": [
                 {
@@ -604,7 +604,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-08-29T18:55:56+00:00"
+            "time": "2026-08-29T18:55:56+00:00",
+            "published-time": "2026-12-28T12:25:53+00:00"
         },
         {
             "name": "bacon/bacon-qr-code",
